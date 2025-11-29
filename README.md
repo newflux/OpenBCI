@@ -1,0 +1,2 @@
+# OpenBCI
+Demo GUI
